@@ -6,13 +6,28 @@
 ---
 # Heading 1
 
+Tables in the wiki:
+
+| **Information type** | **Description** |
+ --- | ---
+| Concept | Use it to provide conceptual information, answering the question "What is this?" |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ### This is a long title for a place to link to. 
 
+![image](https://raw.githubusercontent.com/cdpearsontx/documentation/refs/heads/main/cat-on-moon-profile.jpg)
+
 <div align="left">
-<a href="https://www.youtube.com/watch?v=Z8ANihFXlgU&ab_channel=SleepTube-HypnoticRelaxation" target="_blank">
-<img src="https://raw.githubusercontent.com/cdpearsontx/documentation/36f697ea94945411778cb8e7a130a7dc3188d680/yt-thmb.JPG" width="300" height="200" title="deep-focus-music" alt="lush tropical jungle">
+<a href="https://www.youtube.com/watch?v=8N5qx1eNz4o" target="_blank">
+<img src="https://img.youtube.com/vi/8N5qx1eNz4o/0.jpg" width="300" height="200" title="deep-focus-music" alt="lush tropical jungle">
 </div>
+
+---
+
+
+
+
 ---
 
 **Contact:**
