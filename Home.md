@@ -1,4 +1,4 @@
-#Table of Contents
+# Table of Contents
 1. [My Topic title](#Heading-1)
 2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
 
